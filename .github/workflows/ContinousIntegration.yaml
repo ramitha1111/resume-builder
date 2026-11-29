@@ -1,6 +1,7 @@
 name: Continuous Integration with Build and Test
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
